@@ -6,3 +6,4 @@ apt-get php5-sqlite3
 
 ln -s /home/nazwa_użytkownika/strona /var/www/stronka
 
+chmod 777 na bazie danych
